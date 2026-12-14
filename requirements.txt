@@ -1,0 +1,10 @@
+tensorflow==2.22.0
+numpy==2.4.6
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+pillow==13.0.0
+kagglehub==1.0.3
+gradio==6.33.0
+notebook
